@@ -12,7 +12,7 @@ export function Header() {
     <header className="w-full sticky top-0 z-30 bg-paper border-b-2 border-ink">
       <div className="max-w-7xl mx-auto px-5 md:px-10 py-3.5 flex items-center justify-between gap-4">
         <a href="#topo" className="inline-flex items-center shrink-0" aria-label="César Favacho — Início">
-          <img src="/assinatura-preta.png" alt="Assinatura César Favacho" className="h-7 md:h-8 w-auto object-contain" />
+          <img src="/Logo.png" alt="Assinatura César Favacho" className="h-9 md:h-10 w-auto object-contain" />
         </a>
 
         <nav aria-label="Navegação principal" className="hidden md:flex items-center gap-8">

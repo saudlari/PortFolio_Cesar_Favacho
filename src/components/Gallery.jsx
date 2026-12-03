@@ -2,28 +2,28 @@ import { Icon } from './Icon.jsx'
 
 const photos = [
   {
-    src: '/fotos/mantis-campo.jpg',
+    src: '/fotos/mantis-campo.webp',
     alt: 'Louva-a-deus (Mantodea) fotografado por César Favacho',
     caption: 'Mantodea · Campo',
     index: '01',
     rotate: '-rotate-1',
   },
   {
-    src: '/fotos/aranha.jpg',
+    src: '/fotos/aranha.webp',
     alt: 'Aranha em fundo claro (Araneae) por César Favacho',
     caption: 'Araneae · Macro',
     index: '02',
     rotate: 'rotate-1',
   },
   {
-    src: '/fotos/besouro.jpg',
+    src: '/fotos/besouro.webp',
     alt: 'Sequência de voo de besouro (Coleoptera) por César Favacho',
     caption: 'Coleoptera · Voo',
     index: '03',
     rotate: '-rotate-1',
   },
   {
-    src: '/fotos/escamas.jpg',
+    src: '/fotos/escamas.webp',
     alt: 'Detalhe macro de escamas de mariposa por César Favacho',
     caption: 'Lepidoptera · Escamas',
     index: '04',

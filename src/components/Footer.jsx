@@ -15,7 +15,7 @@ export function Footer() {
     <footer id="contato" className="w-full bg-ink text-paper border-t-2 border-ink">
       <div className="max-w-7xl mx-auto px-5 md:px-10 py-14 grid grid-cols-1 md:grid-cols-12 gap-10 items-start">
         <div className="md:col-span-5 flex flex-col gap-5 items-start">
-          <img src="/assinatura-branca.png" alt="Assinatura César Favacho em branco" className="h-8 md:h-9 w-auto object-contain" />
+          <img src="/LogoBranco.png" alt="Assinatura César Favacho em branco" className="h-9 md:h- w-auto object-contain" />
           <p className="font-body text-body-md text-paper-warm max-w-sm">
             Divulgação científica, storytelling em vídeo, palestras e consultoria em entomologia para aproximar a ciência das pessoas.
           </p>
@@ -51,8 +51,8 @@ export function Footer() {
           <div className="flex flex-col gap-3">
             <span className="font-label text-label-sm text-lime uppercase">Acadêmico</span>
             <a href="https://busca-cv-lattes.cnpq.br/curriculo/6056871547484131" target="_blank" rel="noopener noreferrer" className="font-label text-label-lg text-paper hover:text-lime transition-colors">Currículo Lattes</a>
-            <span className="font-body text-body-md text-paper-warm">Insetos do Brasil: Diversidade e Taxonomia (Cap. 22 · Mantodea)</span>
-            <a href="https://www.gov.br/inpa/pt-br/sites/incts/biodossel/publicacoes/insetos-do-brasil-diversidade-e-taxonomia" target="_blank" rel="noopener noreferrer" className="font-label text-label-lg text-paper hover:text-lime transition-colors">ResearchGate</a>
+            <span className="font-body text-body-md text-paper-warm"></span>
+            <a href="https://www.gov.br/inpa/pt-br/sites/incts/biodossel/publicacoes/insetos-do-brasil-diversidade-e-taxonomia" target="_blank" rel="noopener noreferrer" className="font-label text-label-lg text-paper hover:text-lime transition-colors">Insetos do Brasil: Diversidade e Taxonomia (Cap. 22 · Mantodea)</a>
           </div>
         </div>
       </div>
