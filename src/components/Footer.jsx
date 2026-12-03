@@ -52,6 +52,7 @@ export function Footer() {
             <span className="font-label text-label-sm text-lime uppercase">Acadêmico</span>
             <a href="https://busca-cv-lattes.cnpq.br/curriculo/6056871547484131" target="_blank" rel="noopener noreferrer" className="font-label text-label-lg text-paper hover:text-lime transition-colors">Currículo Lattes</a>
             <span className="font-body text-body-md text-paper-warm">Insetos do Brasil: Diversidade e Taxonomia (Cap. 22 · Mantodea)</span>
+            <a href="https://www.gov.br/inpa/pt-br/sites/incts/biodossel/publicacoes/insetos-do-brasil-diversidade-e-taxonomia" target="_blank" rel="noopener noreferrer" className="font-label text-label-lg text-paper hover:text-lime transition-colors">ResearchGate</a>
           </div>
         </div>
       </div>

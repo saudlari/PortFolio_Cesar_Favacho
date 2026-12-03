@@ -61,7 +61,7 @@ export function Hero() {
 
           <figure className="relative bg-paper-card border-2 border-ink p-2.5 pb-4 rounded-xl shadow-collage-lg -rotate-2">
             <img
-              src="/fotos/campo.jpg"
+              src="/fotos/campo.webp"
               alt="Retrato de César Favacho em campo"
               className="w-full aspect-[4/3] object-cover object-center rounded-lg border border-ink"
             />
@@ -72,12 +72,12 @@ export function Hero() {
           </figure>
 
           <div className="hidden sm:block absolute bottom-16 -left-7 w-28 h-28 rounded-full overflow-hidden border-2 border-ink bg-paper-card shadow-collage rotate-3">
-            <img src="/fotos/mantis-macro.jpg" alt="Macro de louva-a-deus (Mantodea)" className="w-full h-full object-cover" />
+            <img src="/fotos/mantis-macro.webp" alt="Macro de louva-a-deus (Mantodea)" className="w-full h-full object-cover" />
           </div>
 
           <div className="hidden sm:block absolute top-12 -right-5 w-36 bg-paper-card border-2 border-ink p-1.5 rounded-lg shadow-collage rotate-3">
             <img
-              src="/fotos/pacoca.jpg"
+              src="/fotos/pacoca.webp"
               alt="Formigas em estudo macro"
               className="w-full h-20 object-cover rounded border border-ink"
             />

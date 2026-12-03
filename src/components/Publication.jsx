@@ -7,7 +7,7 @@ export function Publication() {
         <div className="lg:col-span-5 relative">
           <div className="bg-paper-card p-2.5 rounded-xl border-2 border-ink shadow-collage-lime -rotate-2">
             <img
-              src="/fotos/mantis-macro.jpg"
+              src="/fotos/mantis-macro.webp"
               alt="Retrato macro de louva-a-deus (Mantodea) por César Favacho"
               className="w-full aspect-[4/5] object-cover rounded-lg border border-ink"
             />
@@ -23,6 +23,7 @@ export function Publication() {
 
           <h2 id="chapter-title" className="font-headline text-headline-lg-mobile md:text-headline-lg text-paper text-balance">
             Mantodea (louva-a-deus) — Insetos do Brasil: Diversidade e Taxonomia
+            <a href="https://www.gov.br/inpa/pt-br/sites/incts/biodossel/publicacoes/insetos-do-brasil-diversidade-e-taxonomia" target="_blank" rel="noopener noreferrer"></a>
           </h2>
 
           <p className="font-body text-body-lg text-cream text-pretty max-w-prose">
@@ -31,7 +32,7 @@ export function Publication() {
 
           <div className="flex flex-wrap items-center gap-4 pt-2">
             <a
-              href="https://www.flickr.com/photos/mantodea/page8/"
+              href="https://www.flickr.com/people/mantodea/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-lime text-ink border-2 border-ink shadow-collage hover:bg-paper transition-colors"

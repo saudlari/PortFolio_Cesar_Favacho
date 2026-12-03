@@ -8,7 +8,7 @@ export const appearances = [
     "summary": "Participação como especialista convidado no quadro de entrevista com Tatá Werneck.",
     "actionLabel": "Assistir trecho",
     "url": "https://youtu.be/RohhcnyGdNU?si=llrcOd4zxRHQvyCA",
-    "image": "/fotos/lady-night.jpg",
+    "image": "/fotos/lady-night.webp",
     "imageAlt": "Tatá Werneck durante o quadro Entrevista com Especialista no Lady Night (Multishow)"
   },
   {
@@ -20,7 +20,7 @@ export const appearances = [
     "summary": "Análise sobre comportamento coletivo, recrutamento e forrageamento de formigas em ambiente urbano.",
     "actionLabel": "Ler matéria",
     "url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2024/05/23/guerra-da-pacoca-serie-de-videos-viraliza-ao-mostrar-comportamento-de-formigas.ghtml",
-    "image": "/fotos/pacoca.jpg",
+    "image": "/fotos/pacoca.webp",
     "imageAlt": "Estudo macro de artrópode por César Favacho"
   },
   {
@@ -32,7 +32,7 @@ export const appearances = [
     "summary": "Registro em campo da espécie Thysania agrippina e explicação sobre sua ecologia e envergadura.",
     "actionLabel": "Ler matéria",
     "url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2023/11/23/biologo-registra-bruxa-branca-umas-das-maiores-mariposas-em-envergadura-de-asas-do-mundo.ghtml",
-    "image": "/fotos/escamas.jpg",
+    "image": "/fotos/escamas.webp",
     "imageAlt": "Detalhe macro de escamas de mariposa"
   },
   {
@@ -44,7 +44,7 @@ export const appearances = [
     "summary": "Explicação anatômica sobre o vaso dorsal e o sistema circulatório aberto dos insetos.",
     "actionLabel": "Ler matéria",
     "url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2024/04/09/videos-mostram-coracoes-de-insetos-batendo-entenda-como-sistema-funciona.ghtml",
-    "image": "/fotos/lagarta.jpg",
+    "image": "/fotos/lagarta.webp",
     "imageAlt": "Lagarta translúcida mostrando o vaso dorsal (coração) pulsante"
   },
   {
@@ -56,7 +56,7 @@ export const appearances = [
     "summary": "Guia prático de morfologia e comportamento para identificar ordens frequentemente confundidas.",
     "actionLabel": "Ler matéria",
     "url": "https://g1.globo.com/sp/campinas-regiao/terra-da-gente/noticia/2020/09/16/gafanhoto-grilo-esperanca-louva-a-deus-ou-bicho-pau-veja-como-diferenciar-esses-insetos.ghtml",
-    "image": "/fotos/mantis-campo.jpg",
+    "image": "/fotos/mantis-campo.webp",
     "imageAlt": "Louva-a-deus em destaque sobre fundo verde"
   },
   {
@@ -68,7 +68,7 @@ export const appearances = [
     "summary": "Bastidores da série viral que transformou curiosidade cotidiana em educação ambiental.",
     "actionLabel": "Ver no Instagram",
     "url": "https://www.instagram.com/reel/C7UKXt3OEpc/?igsh=MXhnb3I3bzgwcXVwbQ%3D%3D",
-    "image": "/fotos/pacoca.jpg",
+    "image": "/fotos/pacoca.webp",
     "imageAlt": "Cartaz do mini documentário A Paçoca 2, escrito e dirigido por César Favacho"
   },
   {
